@@ -1,0 +1,43 @@
+{
+  "student_profile": {
+    "name": "Sample Athlete",
+    "sport": "NCAA D1 Men's Tennis",
+    "major": "Computer Science",
+    "class_standing": "Senior in Computer Science",
+    "target_graduation": "Fall 2026",
+    "current_term": "Fall 2026",
+    "completed_credits": 90,
+    "required_total_credits": 120,
+    "semester_mode": "in_season_athlete",
+    "cumulative_gpa": 3.21,
+    "gpa_source": "audit_estimate"
+  },
+  "courses": [
+    { "course_code": "ENGL 101", "title": "College Writing I", "credits": 3, "category": "gen_ed", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Medium", "grade": "B+", "term_taken": "Fall 2022" },
+    { "course_code": "MATH 120", "title": "College Algebra", "credits": 3, "category": "math_core", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Medium", "grade": "A", "term_taken": "Fall 2022" },
+    { "course_code": "CMPS 101", "title": "Introduction to Computer Science", "credits": 3, "category": "major_core", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Low", "grade": "A", "term_taken": "Fall 2022" },
+    { "course_code": "HIST 101", "title": "World History I", "credits": 3, "category": "gen_ed", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Low", "grade": "B", "term_taken": "Fall 2022" },
+    { "course_code": "HLTH 110", "title": "Personal Wellness and Nutrition", "credits": 1, "category": "elective", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Low", "grade": "A", "term_taken": "Fall 2022" },
+    { "course_code": "ENGL 102", "title": "College Writing II", "credits": 3, "category": "gen_ed", "status": "completed", "prerequisites": ["ENGL 101"], "offered_terms": ["Fall", "Spring"], "workload": "Medium", "grade": "B", "term_taken": "Spring 2023" },
+    { "course_code": "MATH 264", "title": "Calculus I", "credits": 4, "category": "math_core", "status": "completed", "prerequisites": ["MATH 120"], "offered_terms": ["Fall", "Spring"], "workload": "High", "grade": "B+", "term_taken": "Spring 2023" },
+    { "course_code": "CMPS 150", "title": "Programming Fundamentals", "credits": 3, "category": "major_core", "status": "completed", "prerequisites": ["CMPS 101"], "offered_terms": ["Fall", "Spring"], "workload": "Medium", "grade": "A-", "term_taken": "Spring 2023" },
+    { "course_code": "COMM 210", "title": "Public Speaking", "credits": 3, "category": "gen_ed", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Low", "grade": "A", "term_taken": "Spring 2023" },
+    { "course_code": "MATH 265", "title": "Calculus II", "credits": 4, "category": "math_core", "status": "completed", "prerequisites": ["MATH 264"], "offered_terms": ["Fall", "Spring"], "workload": "High", "grade": "B", "term_taken": "Fall 2023" },
+    { "course_code": "CMPS 250", "title": "Data Structures and Algorithms", "credits": 3, "category": "major_core", "status": "completed", "prerequisites": ["CMPS 150"], "offered_terms": ["Fall", "Spring"], "workload": "High", "grade": "B+", "term_taken": "Fall 2023" },
+    { "course_code": "CMPS 220", "title": "Discrete Mathematics for Computing", "credits": 3, "category": "major_core", "status": "completed", "prerequisites": ["MATH 120"], "offered_terms": ["Fall"], "workload": "High", "grade": "B", "term_taken": "Fall 2023" },
+    { "course_code": "PSYC 101", "title": "Introduction to Psychology", "credits": 3, "category": "gen_ed", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Low", "grade": "A", "term_taken": "Fall 2023" },
+    { "course_code": "CMPS 300", "title": "Computer Organization and Architecture", "credits": 3, "category": "major_core", "status": "completed", "prerequisites": ["CMPS 250"], "offered_terms": ["Spring"], "workload": "High", "grade": "B-", "term_taken": "Spring 2024" },
+    { "course_code": "CMPS 310", "title": "Operating Systems", "credits": 3, "category": "major_core", "status": "completed", "prerequisites": ["CMPS 300"], "offered_terms": ["Fall"], "workload": "High", "grade": "B", "term_taken": "Fall 2024" },
+    { "course_code": "CMPS 320", "title": "Software Engineering", "credits": 3, "category": "major_core", "status": "completed", "prerequisites": ["CMPS 250"], "offered_terms": ["Fall", "Spring"], "workload": "High", "grade": "A-", "term_taken": "Fall 2024" },
+    { "course_code": "CMPS 330", "title": "Computer Networks", "credits": 3, "category": "major_core", "status": "completed", "prerequisites": ["CMPS 300"], "offered_terms": ["Spring"], "workload": "Medium", "grade": "B+", "term_taken": "Spring 2025" },
+    { "course_code": "CMPS 350", "title": "Algorithms and Complexity", "credits": 3, "category": "major_core", "status": "completed", "prerequisites": ["CMPS 250", "CMPS 220"], "offered_terms": ["Spring"], "workload": "High", "grade": "B", "term_taken": "Spring 2025" },
+    { "course_code": "MATH 310", "title": "Statistics for Computing", "credits": 3, "category": "math_core", "status": "completed", "prerequisites": ["MATH 265"], "offered_terms": ["Spring"], "workload": "Medium", "grade": "A-", "term_taken": "Spring 2025" },
+    { "course_code": "HIST 201", "title": "World Civilization I", "credits": 3, "category": "gen_ed", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Low", "grade": "B+", "term_taken": "Fall 2025" },
+    { "course_code": "CMPS 360", "title": "Artificial Intelligence", "credits": 3, "category": "major_core", "status": "completed", "prerequisites": ["CMPS 350"], "offered_terms": ["Fall"], "workload": "High", "grade": "A-", "term_taken": "Fall 2025" },
+    { "course_code": "MUSC 101", "title": "Music Appreciation", "credits": 3, "category": "gen_ed", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Low", "grade": "A", "term_taken": "Fall 2025" },
+    { "course_code": "CMPS 415", "title": "Legal Issues in Information Technology", "credits": 3, "category": "major_core", "status": "in_progress", "prerequisites": [], "offered_terms": ["Fall"], "workload": "Medium" },
+    { "course_code": "CMPS 340", "title": "Database Management Systems", "credits": 3, "category": "major_core", "status": "in_progress", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "High" },
+    { "course_code": "CMPS 450", "title": "Senior Capstone and Security Architecture", "credits": 3, "category": "major_core", "status": "remaining", "prerequisites": ["CMPS 415"], "offered_terms": ["Spring"], "workload": "High" },
+    { "course_code": "CMPS 480", "title": "Cloud Computing and DevOps", "credits": 3, "category": "major_core", "status": "remaining", "prerequisites": ["CMPS 330"], "offered_terms": ["Spring"], "workload": "High" }
+  ]
+}

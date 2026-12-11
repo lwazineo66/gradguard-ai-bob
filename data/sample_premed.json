@@ -1,0 +1,42 @@
+{
+  "student_profile": {
+    "name": "Sample Pre-Med Student",
+    "sport": "NCAA D1 Women's Track and Field",
+    "major": "Biology",
+    "class_standing": "Junior in Biology",
+    "target_graduation": "Spring 2027",
+    "current_term": "Fall 2026",
+    "completed_credits": 75,
+    "required_total_credits": 120,
+    "semester_mode": "in_season_athlete",
+    "cumulative_gpa": 3.55,
+    "gpa_source": "audit_estimate"
+  },
+  "courses": [
+    { "course_code": "ENGL 101", "title": "College Writing I", "credits": 3, "category": "gen_ed", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Medium", "grade": "A-", "term_taken": "Fall 2022" },
+    { "course_code": "MATH 120", "title": "College Algebra", "credits": 3, "category": "math_core", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Medium", "grade": "B+", "term_taken": "Fall 2022" },
+    { "course_code": "BIOL 101", "title": "General Biology I", "credits": 4, "category": "major_core", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "High", "grade": "A", "term_taken": "Fall 2022" },
+    { "course_code": "CHEM 101", "title": "General Chemistry I", "credits": 4, "category": "science_core", "status": "completed", "prerequisites": [], "offered_terms": ["Fall"], "workload": "High", "grade": "A-", "term_taken": "Fall 2022" },
+    { "course_code": "KINE 102", "title": "Sports Conditioning Theory", "credits": 2, "category": "elective", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Low", "grade": "A", "term_taken": "Fall 2022" },
+    { "course_code": "BIOL 102", "title": "General Biology II", "credits": 4, "category": "major_core", "status": "completed", "prerequisites": ["BIOL 101"], "offered_terms": ["Spring"], "workload": "High", "grade": "A-", "term_taken": "Spring 2023" },
+    { "course_code": "CHEM 102", "title": "General Chemistry II", "credits": 4, "category": "science_core", "status": "completed", "prerequisites": ["CHEM 101"], "offered_terms": ["Spring"], "workload": "High", "grade": "B+", "term_taken": "Spring 2023" },
+    { "course_code": "MATH 150", "title": "Precalculus", "credits": 3, "category": "math_core", "status": "completed", "prerequisites": ["MATH 120"], "offered_terms": ["Fall", "Spring"], "workload": "Medium", "grade": "A", "term_taken": "Spring 2023" },
+    { "course_code": "ENGL 102", "title": "College Writing II", "credits": 3, "category": "gen_ed", "status": "completed", "prerequisites": ["ENGL 101"], "offered_terms": ["Fall", "Spring"], "workload": "Medium", "grade": "B+", "term_taken": "Spring 2023" },
+    { "course_code": "BIOL 210", "title": "Cell Biology and Genetics", "credits": 4, "category": "major_core", "status": "completed", "prerequisites": ["BIOL 102", "CHEM 101"], "offered_terms": ["Fall"], "workload": "High", "grade": "A", "term_taken": "Fall 2023" },
+    { "course_code": "CHEM 201", "title": "Quantitative Analysis", "credits": 4, "category": "science_core", "status": "completed", "prerequisites": ["CHEM 102"], "offered_terms": ["Fall"], "workload": "High", "grade": "B+", "term_taken": "Fall 2023" },
+    { "course_code": "MATH 264", "title": "Calculus I", "credits": 4, "category": "math_core", "status": "completed", "prerequisites": ["MATH 150"], "offered_terms": ["Fall", "Spring"], "workload": "High", "grade": "B", "term_taken": "Fall 2023" },
+    { "course_code": "BIOL 310", "title": "Microbiology and Lab", "credits": 4, "category": "major_core", "status": "completed", "prerequisites": ["BIOL 210"], "offered_terms": ["Spring"], "workload": "High", "grade": "A-", "term_taken": "Spring 2024" },
+    { "course_code": "PHYS 201", "title": "General Physics I", "credits": 4, "category": "science_core", "status": "completed", "prerequisites": ["MATH 264"], "offered_terms": ["Spring"], "workload": "High", "grade": "B+", "term_taken": "Spring 2024" },
+    { "course_code": "SOCL 101", "title": "Principles of Sociology", "credits": 3, "category": "gen_ed", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Low", "grade": "A", "term_taken": "Spring 2024" },
+    { "course_code": "BIOL 320", "title": "Biochemistry I", "credits": 4, "category": "major_core", "status": "completed", "prerequisites": ["BIOL 310", "CHEM 201"], "offered_terms": ["Fall"], "workload": "High", "grade": "B+", "term_taken": "Fall 2024" },
+    { "course_code": "BIOL 330", "title": "Human Anatomy and Physiology", "credits": 4, "category": "major_core", "status": "completed", "prerequisites": ["BIOL 210"], "offered_terms": ["Fall"], "workload": "High", "grade": "A-", "term_taken": "Fall 2024" },
+    { "course_code": "PHIL 210", "title": "Biomedical Ethics", "credits": 3, "category": "gen_ed", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Low", "grade": "A", "term_taken": "Fall 2024" },
+    { "course_code": "BIOL 410", "title": "Molecular Genetics and Lab", "credits": 4, "category": "major_core", "status": "in_progress", "prerequisites": ["BIOL 320"], "offered_terms": ["Fall"], "workload": "High" },
+    { "course_code": "CHEM 301", "title": "Organic Chemistry I", "credits": 4, "category": "major_core", "status": "in_progress", "prerequisites": ["CHEM 201"], "offered_terms": ["Fall"], "workload": "High" },
+    { "course_code": "ARTS 105", "title": "Visual Arts Appreciation", "credits": 3, "category": "gen_ed", "status": "in_progress", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Low" },
+    { "course_code": "CHEM 302", "title": "Organic Chemistry II", "credits": 4, "category": "major_core", "status": "remaining", "prerequisites": ["CHEM 301"], "offered_terms": ["Spring"], "workload": "High" },
+    { "course_code": "BIOL 420", "title": "Immunology", "credits": 3, "category": "major_core", "status": "remaining", "prerequisites": ["BIOL 410"], "offered_terms": ["Spring"], "workload": "High" },
+    { "course_code": "ENGL 220", "title": "Technical and Scientific Writing", "credits": 3, "category": "gen_ed", "status": "remaining", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Low" },
+    { "course_code": "BIOL 490", "title": "Senior Research Seminar", "credits": 3, "category": "major_core", "status": "remaining", "prerequisites": ["BIOL 410", "CHEM 302"], "offered_terms": ["Spring"], "workload": "High" }
+  ]
+}

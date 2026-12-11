@@ -1,0 +1,42 @@
+{
+  "student_profile": {
+    "name": "Sample Finance Student",
+    "major": "Finance",
+    "class_standing": "Sophomore in Finance",
+    "target_graduation": "Spring 2028",
+    "current_term": "Fall 2026",
+    "completed_credits": 30,
+    "required_total_credits": 120,
+    "semester_mode": "standard",
+    "cumulative_gpa": 3.42,
+    "gpa_source": "audit_estimate"
+  },
+  "courses": [
+    { "course_code": "ENGL 101", "title": "College Writing I", "credits": 3, "category": "gen_ed", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Medium", "grade": "A-", "term_taken": "Fall 2024" },
+    { "course_code": "MATH 120", "title": "College Algebra", "credits": 3, "category": "math_core", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Medium", "grade": "B+", "term_taken": "Fall 2024" },
+    { "course_code": "ECON 201", "title": "Principles of Microeconomics", "credits": 3, "category": "business_core", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Medium", "grade": "A", "term_taken": "Fall 2024" },
+    { "course_code": "COMM 101", "title": "Public Speaking", "credits": 3, "category": "gen_ed", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Low", "grade": "A", "term_taken": "Fall 2024" },
+    { "course_code": "HIST 101", "title": "World History", "credits": 3, "category": "gen_ed", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Low", "grade": "B+", "term_taken": "Fall 2024" },
+    { "course_code": "BIOL 100", "title": "Introduction to Biology", "credits": 3, "category": "science_core", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Low", "grade": "B", "term_taken": "Spring 2025" },
+    { "course_code": "ENGL 102", "title": "College Writing II", "credits": 3, "category": "gen_ed", "status": "completed", "prerequisites": ["ENGL 101"], "offered_terms": ["Fall", "Spring"], "workload": "Medium", "grade": "A-", "term_taken": "Spring 2025" },
+    { "course_code": "PHIL 101", "title": "Introduction to Philosophy", "credits": 3, "category": "gen_ed", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Low", "grade": "A", "term_taken": "Spring 2025" },
+    { "course_code": "MATH 125", "title": "Finite Mathematics", "credits": 3, "category": "math_core", "status": "completed", "prerequisites": ["MATH 120"], "offered_terms": ["Spring"], "workload": "Medium", "grade": "B", "term_taken": "Spring 2025" },
+    { "course_code": "PSYC 101", "title": "Introduction to Psychology", "credits": 3, "category": "gen_ed", "status": "completed", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Low", "grade": "B+", "term_taken": "Spring 2025" },
+    { "course_code": "ACTG 201", "title": "Financial Accounting", "credits": 3, "category": "business_core", "status": "in_progress", "prerequisites": ["MATH 120"], "offered_terms": ["Fall", "Spring"], "workload": "Medium" },
+    { "course_code": "ECON 202", "title": "Principles of Macroeconomics", "credits": 3, "category": "business_core", "status": "in_progress", "prerequisites": ["ECON 201"], "offered_terms": ["Fall", "Spring"], "workload": "Medium" },
+    { "course_code": "MATH 130", "title": "Business Calculus", "credits": 3, "category": "math_core", "status": "in_progress", "prerequisites": ["MATH 120"], "offered_terms": ["Fall", "Spring"], "workload": "High" },
+    { "course_code": "ENGL 210", "title": "Business and Professional Writing", "credits": 3, "category": "gen_ed", "status": "in_progress", "prerequisites": ["ENGL 102"], "offered_terms": ["Fall", "Spring"], "workload": "Medium" },
+    { "course_code": "STAT 210", "title": "Business Statistics", "credits": 3, "category": "business_core", "status": "remaining", "prerequisites": ["MATH 125"], "offered_terms": ["Spring"], "workload": "High" },
+    { "course_code": "ACTG 202", "title": "Managerial Accounting", "credits": 3, "category": "business_core", "status": "remaining", "prerequisites": ["ACTG 201"], "offered_terms": ["Spring"], "workload": "High" },
+    { "course_code": "FIN 301", "title": "Principles of Finance", "credits": 3, "category": "major_core", "status": "remaining", "prerequisites": ["ACTG 201", "MATH 130"], "offered_terms": ["Fall", "Spring"], "workload": "High" },
+    { "course_code": "MGMT 301", "title": "Principles of Management", "credits": 3, "category": "business_core", "status": "remaining", "prerequisites": ["ECON 202"], "offered_terms": ["Fall", "Spring"], "workload": "Medium" },
+    { "course_code": "MKTG 301", "title": "Principles of Marketing", "credits": 3, "category": "business_core", "status": "remaining", "prerequisites": ["ECON 202"], "offered_terms": ["Fall", "Spring"], "workload": "Medium" },
+    { "course_code": "BLAW 210", "title": "Business Law", "credits": 3, "category": "business_core", "status": "remaining", "prerequisites": [], "offered_terms": ["Fall"], "workload": "Medium" },
+    { "course_code": "FIN 310", "title": "Investments", "credits": 3, "category": "major_core", "status": "remaining", "prerequisites": ["FIN 301"], "offered_terms": ["Fall"], "workload": "High" },
+    { "course_code": "FIN 320", "title": "Financial Institutions and Markets", "credits": 3, "category": "major_core", "status": "remaining", "prerequisites": ["FIN 301"], "offered_terms": ["Spring"], "workload": "Medium" },
+    { "course_code": "PHIL 220", "title": "Ethics in Society", "credits": 3, "category": "gen_ed", "status": "remaining", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Low" },
+    { "course_code": "ARTS 105", "title": "Arts and Culture", "credits": 3, "category": "gen_ed", "status": "remaining", "prerequisites": [], "offered_terms": ["Fall", "Spring"], "workload": "Low" },
+    { "course_code": "FIN 401", "title": "Portfolio Management", "credits": 3, "category": "major_core", "status": "remaining", "prerequisites": ["FIN 310", "FIN 320"], "offered_terms": ["Spring"], "workload": "High" },
+    { "course_code": "FIN 450", "title": "Corporate Finance and Valuation", "credits": 3, "category": "major_core", "status": "remaining", "prerequisites": ["FIN 310"], "offered_terms": ["Fall"], "workload": "High" }
+  ]
+}
